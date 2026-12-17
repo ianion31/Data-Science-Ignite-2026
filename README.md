@@ -49,8 +49,6 @@ Data-Science-Ignite-2026/
 ├── notebooks/
 │   └── competition.ipynb
 │
-├── outputs/
-│
 └── README.md
 ```
 
