@@ -62,7 +62,6 @@ Data-Science-Ignite-2026/
 | `sample_submission.csv` | Template format pengumpulan hasil prediksi. |
 | `notebooks/` | Menyimpan notebook untuk seluruh proses analisis dan pemodelan. |
 | `competition.ipynb` | Notebook utama yang berisi EDA, preprocessing, feature engineering, training, evaluasi, dan submission. |
-| `outputs/` | Direktori untuk menyimpan hasil eksperimen dan keluaran analisis. |
 | `README.md` | Dokumentasi proyek. |
 
 ## 4. Dataset dan Target Prediksi
